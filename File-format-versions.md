@@ -12,6 +12,60 @@ From time to time, a change in the file format becomes necessary. Specifically, 
 ## Format documentation
 ### v1
 
+#### de.unistuttgart.ims.coref.annotator.api.v1.Mention 
+Inherits from: `uima.tcas.Annotation`
+
+
+Description: A mention in the text.
+
+##### Features
+| Name | Description | Range |
+| ---- | ----------- | ----- |
+| Entity | the entity that this mention belongs to. | de.unistuttgart.ims.coref.annotator.api.v1.Entity |
+| Discontinuous | If this mention is discontinuous, the detached part is stored here. | de.unistuttgart.ims.coref.annotator.api.v1.DetachedMentionPart |
+| Flags | An array of strings that stores flags | uima.cas.StringArray |
+
+#### de.unistuttgart.ims.coref.annotator.api.v1.Entity 
+Inherits from: `uima.cas.TOP`
+
+
+Description: An entity, that is not linked to a specific text segment.
+
+##### Features
+| Name | Description | Range |
+| ---- | ----------- | ----- |
+| Label | A label of the entity, shown in the tree view. | uima.cas.String |
+| Color | The color used for underlining | uima.cas.Integer |
+| Key | The key for keyboard based annotation | uima.cas.String |
+| Flags | An array of strings that stores flags | uima.cas.StringArray |
+| Hidden | A boolean to indicate whether this entity has been hidden | uima.cas.Boolean |
+| XmlId | A field to store the xml id of the entity, if it has been loaded from TEI/XML | uima.cas.String |
+
+#### de.unistuttgart.ims.coref.annotator.api.v1.EntityGroup 
+Inherits from: `de.unistuttgart.ims.coref.annotator.api.v1.Entity
+			`
+
+
+Description: Represents an entity group
+
+##### Features
+| Name | Description | Range |
+| ---- | ----------- | ----- |
+| Members | An array containin the members of the group | uima.cas.FSArray |
+
+#### de.unistuttgart.ims.coref.annotator.api.v1.DetachedMentionPart
+			 
+Inherits from: `uima.tcas.Annotation`
+
+
+Description: For detached relative clauses etc., this is used to mark them
+
+##### Features
+| Name | Description | Range |
+| ---- | ----------- | ----- |
+| Mention | A pointer to the mention this detached part belongs to | de.unistuttgart.ims.coref.annotator.api.v1.Mention |
+
+
 ### Legacy
 This is the type system that has been used from the start. It does not contain a version number, which is why it's called legacy.
 
