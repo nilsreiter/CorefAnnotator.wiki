@@ -2,7 +2,7 @@ From time to time, a change in the file format becomes necessary. Specifically, 
 
 | Type system version | Application version | 
 | ------------------- | ------------------- |
-| v1                  | 1.5 - ?             |
+| v1                  | 1.5 -               |
 | LEGACY              | 1.0.0-alpha1 - 1.4  |
 
 ## Conversion
