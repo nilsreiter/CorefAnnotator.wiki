@@ -31,8 +31,6 @@ Description:
 #### de.unistuttgart.ims.coref.annotator.api.Entity 
 Inherits from: `uima.cas.TOP`
 
-Description: 
-
 ##### Features
 | Name | Description | Range |
 | ---- | ----------- | ----- |
@@ -46,8 +44,6 @@ Description:
 #### de.unistuttgart.ims.coref.annotator.api.EntityGroup 
 Inherits from: `de.unistuttgart.ims.coref.annotator.api.Entity`
 
-Description: 
-
 ##### Features
 | Name | Description | Range |
 | ---- | ----------- | ----- |
@@ -57,8 +53,6 @@ Description:
 			 
 Inherits from: `uima.tcas.Annotation`
 
-Description: 
-
 ##### Features
 | Name | Description | Range |
 | ---- | ----------- | ----- |
@@ -67,8 +61,6 @@ Description:
 #### de.unistuttgart.ims.coref.annotator.api.Comment 
 Inherits from: `uima.cas.TOP`
 
-Description: 
-
 ##### Features
 | Name | Description | Range |
 | ---- | ----------- | ----- |
@@ -76,10 +68,7 @@ Description:
 | Value |  | uima.cas.String |
 
 #### de.unistuttgart.ims.coref.annotator.api.MentionComment 
-Inherits from: `de.unistuttgart.ims.coref.annotator.api.Comment
-			`
-
-Description: 
+Inherits from: `de.unistuttgart.ims.coref.annotator.api.Comment`
 
 ##### Features
 | Name | Description | Range |
@@ -88,10 +77,8 @@ Description:
 
 #### de.unistuttgart.ims.coref.annotator.api.AnnotationComment
 			 
-Inherits from: `de.unistuttgart.ims.coref.annotator.api.Comment
-			`
+Inherits from: `de.unistuttgart.ims.coref.annotator.api.Comment`
 
-Description: 
 
 ##### Features
 | Name | Description | Range |
