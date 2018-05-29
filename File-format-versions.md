@@ -7,7 +7,7 @@ From time to time, a change in the file format becomes necessary. Specifically, 
 
 ## Conversion
 
-
+To convert files from one type system to the other, we use the importer mechanism that is in place to import from other entirely different file types. For each step from one version to the next, an converter is added. Their names all start with the label "Convert", followed by the step they are converting from and to. E.g., the converter labeled `Convert: LEGACY → v1` converts from LEGACY files to v1 files. 
 
 ## Format documentation
 ### v1
