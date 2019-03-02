@@ -40,4 +40,9 @@ In [v1.8.0](https://github.com/nilsreiter/CorefAnnotator/releases/tag/v1.8.0), t
 | MDI_GENDER_MALE_FEMALE | male-female | Male/Female | Entity |
 | MDI_GENDER_TRANSGENDER | transgender | Transgender | Entity |
 
-
+### Flag collection 2 (flags for mentions)
+| Icon | Key | Label | Target type |
+| ---- | ---- | ----- | ---- |
+| MDI_GAVEL | predicate | Predicate | Mention |
+| MDI_ARROW_TOP_LEFT | pronoun | Pronoun | Mention |
+| MDI_TAG | name | Proper name | Mention |
