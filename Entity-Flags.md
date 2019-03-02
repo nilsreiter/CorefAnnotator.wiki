@@ -24,3 +24,20 @@ The editor shows a table with four columns, each row representing one flag (type
 ![Context menu to mark an entity with a flag](Entity-Flags-context_menu.png)
 
 Flags can be applied via the top menu bar or with a secondary click on an entity or mention. The latter opens a context menu which is shown above.
+
+## Flag collections
+
+There is a number of flags that is expected to be needed often. These can be added automatically via so called flag collections. The flag collections will be extended as needed in future versions.
+
+In [v1.8.0](https://github.com/nilsreiter/CorefAnnotator/releases/tag/v1.8.0), the following flags are included.
+
+### Flag collection 1 (flags for entities)
+
+| Icon | Key | Label | Target type |
+| ---- | ---- | ----- | ---- |
+| | female | Female | Entity |
+| | male | Male | Entity |
+| | male-female | Male/Female | Entity |
+| | transgender | Transgender | Entity |
+
+
