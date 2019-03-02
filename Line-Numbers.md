@@ -2,9 +2,13 @@
 
 The program supports two kinds of line numbers, both can be displayed left to the text (but only one at a time). To switch between them, there is a new entry in the view menu.
 
+![View menu for selecting line number style](Line-Numbers-menu.png)
+
 ## Calculated line numbers
 
 Calculated line numbers are in line with what you find in plain text editors. A line is sequence of characters terminated by a newline character. Lines are enumerated starting with 1, and every line number is shown. In some cases, these line numbers are unintuitive, because the text view also supports *soft wrap*: Lines that are longer than one fits into the window are wrapped, so that they appear as multiple lines on the screen. Technically, they still are a single line. If the line numbering would take into account soft wrapping, the line numbers would depend on the window width and would not be stable anymore. 
+
+![Calculated line numbers](Line-Numbers-tristan-calculated.png)
 
 ## Given line numbers
 
@@ -39,6 +43,6 @@ As an example, consider the simple TEI file shown below:
 </TEI>
 ```
 
-This file will be rendered as shown below.
+This file will be rendered as shown below, with the line numbers to the left of the text.
 
-![Pre-defined line numbers](tristan-given-line-numbers.png)
+![Pre-defined line numbers](Line-Numbers-tristan-given.png)
