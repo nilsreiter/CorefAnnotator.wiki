@@ -35,9 +35,9 @@ In [v1.8.0](https://github.com/nilsreiter/CorefAnnotator/releases/tag/v1.8.0), t
 
 | Icon | Key | Label | Target type |
 | ---- | ---- | ----- | ---- |
-| | female | Female | Entity |
-| | male | Male | Entity |
-| | male-female | Male/Female | Entity |
-| | transgender | Transgender | Entity |
+| MDI_GENDER_FEMALE | female | Female | Entity |
+| MDI_GENDER_MALE | male | Male | Entity |
+| MDI_GENDER_MALE_FEMALE | male-female | Male/Female | Entity |
+| MDI_GENDER_TRANSGENDER | transgender | Transgender | Entity |
 
 
