@@ -1,4 +1,4 @@
-*[![v1.8.0](https://img.shields.io/badge/release-1.8.0-blue.svg?style=flat-square)](https://github.com/nilsreiter/CorefAnnotator/releases/tag/v1.8.0)*
+*[![v1.8.0](https://img.shields.io/badge/since-1.8.0-blue.svg?style=flat-square)](https://github.com/nilsreiter/CorefAnnotator/releases/tag/v1.8.0)*
 
 Since version 1.8, it is possible to add custom flags that can 
 be attached to mentions, entities and detached mention parts. Flags are 
