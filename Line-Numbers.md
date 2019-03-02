@@ -1,4 +1,4 @@
-*[v1.8.0](https://github.com/nilsreiter/CorefAnnotator/releases/tag/v1.8.0)*
+*[![v1.8.0](https://img.shields.io/badge/since-1.8.0-blue.svg?style=flat-square)](https://github.com/nilsreiter/CorefAnnotator/releases/tag/v1.8.0)*
 
 The program supports two kinds of line numbers, both can be displayed left to the text (but only one at a time). To switch between them, there is a new entry in the view menu.
 
