@@ -40,3 +40,5 @@ As an example, consider the simple TEI file shown below:
 ```
 
 This file will be rendered as shown below.
+
+![Pre-defined line numbers](tristan-given-line-numbers.png)
