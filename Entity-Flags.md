@@ -4,7 +4,7 @@ Since version 1.8, it is possible to add custom flags that can
 be attached to mentions, entities and detached mention parts. Flags are 
 stored in the document.
 
-## Flag Editor
+## Flag editor
 
 The flag editor can be opened via the **tools** menu. 
 
@@ -18,3 +18,9 @@ The editor shows a table with four columns, each row representing one flag (type
 - Key: The key is used internally to link to the flags. Each annotation that is flagged stores this key. Initially, the key will be universally unique identifier (UUID), and it can remain this way. For merging and comparing, it is recommended to harmonize the keys in different files. If the key is changed, please note that it should still be **unique** within the document.
 - Label: The label is displayed in the menus and user interface. This is what the annotators see.
 - Target class: Flags can be associated with types of annotations. I.e., each flag can only be assigned to annotations of the kind specified here. There is currently no way of having flags applicable on different annotation types, but it is not a problem to have multiple flags with the same label/icon and different target classes.
+
+## Applying flags
+
+![Context menu to mark an entity with a flag](Entity-Flags-context_menu.png)
+
+Flags can be applied via the top menu bar or with a secondary click on an entity or mention. The latter opens a context menu which is shown above.
