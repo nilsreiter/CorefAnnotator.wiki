@@ -26,3 +26,5 @@ OpenJDK 64-Bit Server VM (build 13+33, mixed mode, sharing)
 ## Java installieren
 
 Die einfachste Variante, um Java zu installieren, ist, ein Installationspaket von [AdoptOpenJDK](https://adoptopenjdk.net) herunterzuladen. Auszuwählen ist die Java-Version (8, 11, oder 13) sowie die JVM ("java virtual machine"). Wenn nichts besonderes dagegenspricht, sollte die neueste Version (derzeit: 13) sowie die HotSpot VM verwendet werden. 
+
+Je nach Betriebssystem dann das Installationspaket herunterladen, ausführen und den Anweisungen auf dem Bildschirm folgen.
