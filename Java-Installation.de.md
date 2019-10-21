@@ -1,3 +1,9 @@
+Inhaltsverzeichnis:
+
+* [Herausfinden, ob Java installiert ist](#herausfinden-ob-java-installiert-ist)
+* [Java installieren](#java-installieren)
+
+
 ## Herausfinden, ob Java installiert ist
 
 ### Mac OS
