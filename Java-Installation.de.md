@@ -1,0 +1,18 @@
+## Herausfinden, ob Java installiert ist
+
+### Mac OS
+
+Das Programm "Terminal" in /Applications/Utilities starten,  `java -version` eingeben und Enter drücken. Wenn Java *nicht* installiert ist, erscheint `-bash: java: command not found` im Fenster. Wer Java installiert hat, sieht etwas so ähnlich wie das hier:
+```
+openjdk version "13" 2019-09-17
+OpenJDK Runtime Environment (build 13+33)
+OpenJDK 64-Bit Server VM (build 13+33, mixed mode, sharing)
+```
+
+### Windows
+
+
+
+## Java installieren
+
+Die einfachste Variante, um Java zu installieren, ist, ein Installationspaket von [AdoptOpenJDK](https://adoptopenjdk.net) herunterzuladen. Auszuwählen ist die Java-Version (8, 11, oder 13) sowie die JVM ("java virtual machine"). Wenn nichts besonderes dagegenspricht, sollte die neueste Version (derzeit: 13) sowie die HotSpot VM verwendet werden. 
