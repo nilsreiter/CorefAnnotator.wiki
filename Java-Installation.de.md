@@ -6,6 +6,8 @@ Inhaltsverzeichnis:
 
 ## Herausfinden, ob Java installiert ist
 
+*Bitte das Betriebssystem beachten!*
+
 ### Mac OS
 
 Das Programm "Terminal" in /Applications/Utilities starten,  `java -version` eingeben und Enter drücken. Wenn Java *nicht* installiert ist, erscheint `-bash: java: command not found` im Fenster. Wer Java installiert hat, sieht etwas so ähnlich wie das hier:
