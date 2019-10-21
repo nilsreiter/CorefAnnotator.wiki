@@ -21,7 +21,9 @@ OpenJDK 64-Bit Server VM (build 13+33, mixed mode, sharing)
 
 ### Windows
 
+Wenn Java installiert ist, sollte es im Programmmenü eine gleichnamige Gruppe mit Anwendungen wie z.B. "Info zu Java" geben, wie im Screenshot gezeigt.
 
+![Startmenu mit Java-Verzeichnis](img/win-startmenu.png)
 
 ## Java installieren
 
